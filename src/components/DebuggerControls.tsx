@@ -90,7 +90,7 @@ export function DebuggerControls({ compact = false }: Props) {
         className="text-xs font-mono font-semibold tabular-nums shrink-0 text-text-muted text-center"
         style={{ minWidth: compact ? 60 : 70 }}
       >
-        {hasSteps ? `${currentStep + 1}/${totalSteps}` : '—/—'}
+        {hasSteps ? `${currentStep + 1}/${totalSteps}` : '- / -'}
       </span>
     </div>
   )

@@ -1,7 +1,7 @@
 // src/types/URLState.ts
 
 export interface URLState {
-  /** Schema version — increment on breaking changes to keep old links valid */
+  /** Schema version, increment on breaking changes to keep old links valid */
   v:       1
   module:  string
   algo?:   string

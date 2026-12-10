@@ -34,7 +34,7 @@ describe('URLStateEncoder', () => {
   })
 
   it('compressed output is shorter than raw JSON for large payloads', () => {
-    // LZString compresses repeated patterns well — a large array is a realistic use case
+    // LZString compresses repeated patterns well: a large array is a realistic use case
     const largeState: URLState = {
       v:      1,
       module: 'sorting',

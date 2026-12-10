@@ -16,7 +16,7 @@ export interface AlgorithmDefinition {
   timeComplexity:  { best: string; average: string; worst: string }
   spaceComplexity: string
   stable:          boolean
-  /** Pure function — records steps into recorder, returns void */
+  /** Pure function, records steps into recorder, returns void */
   record:          (array: number[], recorder: import('@/engine/StepRecorder').StepRecorder) => void
   codeSnippets:    CodeSnippets
 }

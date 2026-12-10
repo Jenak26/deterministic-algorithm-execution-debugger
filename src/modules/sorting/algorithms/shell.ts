@@ -1,7 +1,7 @@
 // src/modules/sorting/algorithms/shell.ts
 // Swap-based shell sort to preserve the multiset invariant at every captured snapshot.
 // Instead of shifting (which creates temporary duplicates), we swap adjacent gap-pairs
-// moving leftward — semantically identical to shift-based shell sort.
+// moving leftward: semantically identical to shift-based shell sort.
 import type { StepRecorder } from '@/engine/StepRecorder'
 import type { HighlightRole } from '@/types/StepSnapshot'
 

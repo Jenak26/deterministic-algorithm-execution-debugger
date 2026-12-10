@@ -1,5 +1,5 @@
 // src/modules/registry.ts
-// Module registry — each phase adds its real module here.
+// Module registry: each phase adds its real module here.
 // For Phase 1, all entries are placeholders with no algorithms or renderer.
 
 export interface ModuleNavEntry {

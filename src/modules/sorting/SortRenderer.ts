@@ -11,7 +11,7 @@ export class SortRenderer extends BaseRenderer<StepSnapshot> {
     const n = snapshot.array.length
     if (n === 0) return
 
-    // Cache max once per frame — the original project's O(n)-per-bar bug is fixed here
+    // Cache max once per frame: the original project's O(n)-per-bar bug is fixed here
     const maxVal = Math.max(...snapshot.array, 1)
 
     // Gap shrinks as n grows so bars stay visible

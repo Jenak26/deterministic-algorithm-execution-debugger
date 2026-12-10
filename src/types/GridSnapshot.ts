@@ -8,7 +8,7 @@ import type { DebugSnapshot } from './DebugSnapshot'
 export const CELL = {
   OPEN:     0,
   WALL:     1,
-  HEAVY:    2,   // weight 5 — passable but expensive
+  HEAVY:    2,   // weight 5, passable but expensive
   START:    3,
   END:      4,
   VISITED:  5,

@@ -23,13 +23,13 @@ function merge(arr: number[], l: number, m: number, r: number, recorder: StepRec
   const left  = arr.slice(l, m + 1)
   const right = arr.slice(m + 1, r + 1)
 
-  // Highlight the two halves being merged — snapshot before any writes
+  // Highlight the two halves being merged, snapshot before any writes
   const hMerge = new Map<number, HighlightRole>()
   for (let k = l; k <= m; k++) hMerge.set(k, 'comparing')
   for (let k = m + 1; k <= r; k++) hMerge.set(k, 'swapping')
   recorder.capture({ array: arr, highlights: hMerge, pointers: { l, m, r }, codeLine: 3, description: `Merge [${l}..${m}] and [${m + 1}..${r}]` })
 
-  // Perform the merge — no snapshots mid-write (would expose partial overwrites)
+  // Perform the merge: no snapshots mid-write (would expose partial overwrites)
   let i = 0, j = 0, k = l
   while (i < left.length && j < right.length) {
     recorder.comparison()
@@ -43,7 +43,7 @@ function merge(arr: number[], l: number, m: number, r: number, recorder: StepRec
   while (i < left.length)  { arr[k] = left[i++];  k++ }
   while (j < right.length) { arr[k] = right[j++]; k++ }
 
-  // Show merged section — arr[l..r] is now fully merged and multiset-valid
+  // Show merged section: arr[l..r] is now fully merged and multiset-valid
   const hDone = new Map<number, HighlightRole>()
   for (let x = l; x <= r; x++) hDone.set(x, 'sorted')
   recorder.capture({ array: arr, highlights: hDone, pointers: { l, r }, codeLine: 6, description: `Subarray [${l}..${r}] merged` })
